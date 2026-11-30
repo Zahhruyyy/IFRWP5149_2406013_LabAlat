@@ -10,8 +10,4 @@ Status latihan pertemuan 4 penulisan generalization dan collaboration✅
 Status latihan pertemuan 5 SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN✅
 Status latihan pertemuan 6 ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS✅
 Status latihan pertemuan 7 Assegment, melengkapi✅
-<<<<<<< HEAD
-Status Latihan Pertemuan 2 Unified Modeling Language (UML)
-=======
-Status Latihan Pertemuan 2 Unified Modeling Language (UML)
->>>>>>> fa4cb8d5cc98acc14d51dd4c33652803a87ff774
+Status Latihan Pertemuan 7 SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
