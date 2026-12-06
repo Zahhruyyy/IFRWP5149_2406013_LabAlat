@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="njJ2wQva2t3stU67qeDn" name="Page-1">
-        <mxGraphModel dx="1113" dy="1300" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1963" dy="976" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="rKu6bChsz-a3pPK7X7BO-0"/>
                 <mxCell id="rKu6bChsz-a3pPK7X7BO-1" parent="rKu6bChsz-a3pPK7X7BO-0"/>
@@ -120,7 +120,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC01" name="Melihat Jadwal Kuliah">
-        <mxGraphModel dx="765" dy="894" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="889" math="0" shadow="0">
+        <mxGraphModel dx="1764" dy="877" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="889" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -196,7 +196,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC02" name="Mengelola Jadwal Kuliah">
-        <mxGraphModel dx="927" dy="1083" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="1081" math="0" shadow="0">
+        <mxGraphModel dx="2173" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="1081" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -280,7 +280,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC03" name="Mengajukan KRS">
-        <mxGraphModel dx="927" dy="1083" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="1081" math="0" shadow="0">
+        <mxGraphModel dx="2173" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="1081" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -364,7 +364,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC04" name=" Memvalidasi KRS">
-        <mxGraphModel dx="816" dy="953" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="889" math="0" shadow="0">
+        <mxGraphModel dx="1790" dy="890" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="889" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -436,7 +436,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC05" name="Mengunduh Bukti Pengajuan">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="840" pageHeight="889" math="0" shadow="0">
+        <mxGraphModel dx="1790" dy="890" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="889" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -511,7 +511,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC06" name="Menyetujui / Menolak KRS">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="840" pageHeight="1081" math="0" shadow="0">
+        <mxGraphModel dx="2173" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="1081" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -595,7 +595,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC07" name="Lihat Kalender Akademik">
-        <mxGraphModel dx="816" dy="953" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="889" math="0" shadow="0">
+        <mxGraphModel dx="1790" dy="890" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="889" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -667,7 +667,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC08" name="Input Nilai Mata Kuliah">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="840" pageHeight="1291" math="0" shadow="0">
+        <mxGraphModel dx="2589" dy="1287" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="1291" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -771,7 +771,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC09" name="Lihat KHS">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="840" pageHeight="985" math="0" shadow="0">
+        <mxGraphModel dx="1995" dy="992" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="985" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
