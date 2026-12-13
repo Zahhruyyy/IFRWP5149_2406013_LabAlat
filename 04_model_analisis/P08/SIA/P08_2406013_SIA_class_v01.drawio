@@ -1,9 +1,178 @@
 <mxfile host="65bd71144e">
     <diagram id="d6LQfqLpls3KWtvPPuys" name="Page-1">
-        <mxGraphModel dx="980" dy="715" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1385" dy="813" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
+                <mxCell id="n8" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=24;tabPosition=left;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=6;spacingTop=3;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="" vertex="1">
+                    <mxGeometry height="715" width="940" x="30" y="45" as="geometry"/>
+                </mxCell>
+                <mxCell id="n9" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=11;" value="SIA" vertex="1">
+                    <mxGeometry height="20" width="100" x="30" y="45" as="geometry"/>
+                </mxCell>
+                <mxCell id="n1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=26;html=1;whiteSpace=wrap;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="204" width="280" x="70" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="n10" parent="n1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="- id: integer&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- nama: string&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;- ketersediaan: boolean&lt;br&gt;- kondisi: KondisiPeralatan&lt;br&gt;- keadaan: boolean&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="280" y="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="n11" parent="n1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="+ tambah(): void&lt;br&gt;+ ubah(): void&lt;br&gt;+ hapus(): void&lt;br&gt;+ periksaKetersediaan(): boolean&lt;br&gt;+ periksaKondisi(): KondisiPeralatan" vertex="1">
+                    <mxGeometry height="102" width="280" y="102" as="geometry"/>
+                </mxCell>
+                <mxCell id="n2" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=26;html=1;whiteSpace=wrap;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" value="Peminjaman" vertex="1">
+                    <mxGeometry height="148" width="330" x="600" y="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="n12" parent="n2" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="- nomorPengajuan: String&lt;br&gt;- status: StatusPeminjaman" vertex="1">
+                    <mxGeometry height="44" width="330" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="n13" parent="n2" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="+ ajukan(): void&lt;br&gt;+ prosesKeputusan(): void" vertex="1">
+                    <mxGeometry height="44" width="330" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="n14" parent="n2" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="aturan: pengembalian hanya bila status Dipinjam; berakhir Selesai" vertex="1">
+                    <mxGeometry height="34" width="330" y="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="n19" edge="1" parent="1" source="n1" style="html=1;rounded=0;edgeStyle=none;startArrow=none;endArrow=none;exitX=1;exitY=0.18;entryX=0;entryY=0.22;strokeColor=#333333;" target="n2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="n20" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+                    <mxGeometry height="20" width="30" x="355" y="106" as="geometry"/>
+                </mxCell>
+                <mxCell id="n21" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="0..*" vertex="1">
+                    <mxGeometry height="20" width="30" x="565" y="106" as="geometry"/>
+                </mxCell>
+                <mxCell id="n22" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="merujuk peralatan yang dipinjam" vertex="1">
+                    <mxGeometry height="20" width="190" x="380" y="135" as="geometry"/>
+                </mxCell>
+                <mxCell id="n3" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=26;html=1;whiteSpace=wrap;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" value="Pengembalian" vertex="1">
+                    <mxGeometry height="96" width="330" x="600" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="n15" parent="n3" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="- tanggalKembali: Date&lt;br&gt;- kondisiSaatKembali: KondisiPeralatan" vertex="1">
+                    <mxGeometry height="44" width="330" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="n16" parent="n3" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="+ catatPengembalian(): void" vertex="1">
+                    <mxGeometry height="26" width="330" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="n24" edge="1" parent="1" source="n2" style="html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=1;startSize=12;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#333333;" target="n3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="n25" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+                    <mxGeometry height="20" width="30" x="775" y="248" as="geometry"/>
+                </mxCell>
+                <mxCell id="n26" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;" value="0..1" vertex="1">
+                    <mxGeometry height="20" width="30" x="775" y="305" as="geometry"/>
+                </mxCell>
+                <mxCell id="n27" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="mencatat pengembalian dari" vertex="1">
+                    <mxGeometry height="20" width="160" x="775" y="276" as="geometry"/>
+                </mxCell>
+                <mxCell id="n4" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=36;html=1;whiteSpace=wrap;collapsible=0;marginBottom=0;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;br&gt;StatusPeminjaman" vertex="1">
+                    <mxGeometry height="116" width="260" x="70" y="615" as="geometry"/>
+                </mxCell>
+                <mxCell id="n17" parent="n4" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="Menunggu Keputusan&lt;br&gt;Ditolak&lt;br&gt;Dipinjam&lt;br&gt;Selesai" vertex="1">
+                    <mxGeometry height="80" width="260" y="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="n5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;horizontal=1;startSize=36;html=1;whiteSpace=wrap;collapsible=0;marginBottom=0;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;br&gt;KondisiPeralatan" vertex="1">
+                    <mxGeometry height="98" width="330" x="600" y="615" as="geometry"/>
+                </mxCell>
+                <mxCell id="n18" parent="n5" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="Baik&lt;br&gt;Rusak Ringan&lt;br&gt;Rusak Berat" vertex="1">
+                    <mxGeometry height="62" width="330" y="36" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="dUVQulr338KuChe26ObL" name="Page-2">
+        <mxGraphModel dx="2069" dy="1815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="VHFRjN7OQT_746nmxeLR-6" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="Package" vertex="1">
+                    <mxGeometry height="790" width="850" x="40" y="-170" as="geometry"/>
+                </mxCell>
+                <mxCell id="VHFRjN7OQT_746nmxeLR-7" parent="VHFRjN7OQT_746nmxeLR-6" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="" vertex="1">
+                    <mxGeometry height="553" relative="1" width="850" as="geometry">
+                        <mxPoint y="30" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="dosen_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="140" width="245" x="-270" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="dosen_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#52677D;strokeWidth=1.2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="Dosen" vertex="1">
+                    <mxGeometry height="38" width="245" x="-270" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="dosen_attrs" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="- nidn : String&amp;nbsp;&lt;div&gt;- nama : String&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="245" x="-270" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="dosen_methods" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="+ inputNilai()" vertex="1">
+                    <mxGeometry height="42" width="245" x="-270" y="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="164" width="245" x="370" y="660" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#52677D;strokeWidth=1.2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="Admin Akademik" vertex="1">
+                    <mxGeometry height="38" width="245" x="370" y="660" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin_attrs" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="" vertex="1">
+                    <mxGeometry height="42" width="245" x="370" y="698" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin_methods" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="+ tambahMahasiswa()&amp;nbsp;&lt;div&gt;+ ubahMahasiswa()&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ hapusMahasiswa()&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="84" width="245" x="370" y="740" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="310" width="300" x="290" y="-10" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#52677D;strokeWidth=1.2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="38" width="300" x="290" y="-10" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_attrs" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="- kodeMK : String&amp;nbsp;&lt;div&gt;- namaMK : String&amp;nbsp;&lt;/div&gt;&lt;div&gt;- semester : Integer&amp;nbsp;&lt;/div&gt;&lt;div&gt;- nilai : Float&amp;nbsp;&lt;/div&gt;&lt;div&gt;- statusPublikasi : StatusPublikasi&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="132" width="300" x="290" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_methods" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="+ inputNilai()&amp;nbsp;&lt;div&gt;+ validasiNilai()&amp;nbsp;&lt;div&gt;+ publikasikan()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="84" width="300" x="290" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_resp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F9FC;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=11;fontFamily=Arial;" value="Responsibility : Mengelola data nilai mahasiswa" vertex="1">
+                    <mxGeometry height="56" width="300" x="290" y="244" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="310" width="245" x="930" y="-10" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#52677D;strokeWidth=1.2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="38" width="245" x="930" y="-10" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_attrs" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="- nim : String&amp;nbsp;&lt;div&gt;- nama : String&amp;nbsp;&lt;/div&gt;&lt;div&gt;- programStudi : String&amp;nbsp;&lt;/div&gt;&lt;div&gt;- angkatan : Integer&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="108" width="245" x="930" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_methods" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="+ tambah()&amp;nbsp;&lt;div&gt;+ ubah()&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ hapus()&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ lihatKHS()&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="108" width="245" x="930" y="136" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_resp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F9FC;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=11;fontFamily=Arial;" value="Responsibility : Mengelola data mahasiswa" vertex="1">
+                    <mxGeometry height="56" width="245" x="930" y="244" as="geometry"/>
+                </mxCell>
+                <mxCell id="enum_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="140" width="245" x="330" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="enum_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#52677D;strokeWidth=1.2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="«enumeration» StatusPublikasi" vertex="1">
+                    <mxGeometry height="38" width="245" x="330" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="enum_attrs" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="" vertex="1">
+                    <mxGeometry height="42" width="245" x="330" y="418" as="geometry"/>
+                </mxCell>
+                <mxCell id="enum_methods" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#52677D;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;fontFamily=Arial;" value="BelumTerpublikasi Terpublikasi" vertex="1">
+                    <mxGeometry height="60" width="245" x="330" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_dosen_nilai" edge="1" parent="1" source="dosen_body" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52677D;strokeWidth=1.5;endArrow=none;startArrow=none;fontSize=11;labelBackgroundColor=#FFFFFF;" target="nilai_body" value="&amp;nbsp;1                          0..*">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_mhs_nilai" edge="1" parent="1" source="mhs_body" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52677D;strokeWidth=1.5;endArrow=none;startArrow=none;fontSize=11;labelBackgroundColor=#FFFFFF;" target="nilai_body" value="i     1                          0..*">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_mhs" edge="1" parent="1" source="admin_body" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52677D;strokeWidth=1.5;endArrow=none;startArrow=none;fontSize=11;labelBackgroundColor=#FFFFFF;" target="mhs_body" value="mengelola">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VHFRjN7OQT_746nmxeLR-5" edge="1" parent="1" source="nilai_resp" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.443;entryY=-0.039;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=open;endFill=0;dashed=1;" target="enum_header">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="VHFRjN7OQT_746nmxeLR-8" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: light-dark(rgb(236, 236, 236), rgb(34, 34, 34)); color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-family: Arial;&quot;&gt;- nama : String&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="50" width="110" x="380" y="694" as="geometry"/>
+                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
